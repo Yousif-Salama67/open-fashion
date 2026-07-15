@@ -22,7 +22,7 @@ Open Fashion is a Flutter application inspired by modern fashion shopping experi
 ## 🎥 App Preview
 
 <p align="center">
-  <img src="screenshots/preview.gif" width="300"/>
+  <img src="screenshots/appPreview.gif" width="300"/>
 </p>
 
 ---
@@ -49,29 +49,47 @@ Open Fashion is a Flutter application inspired by modern fashion shopping experi
 
 ## 📸 Screenshots
 
-### Home Screen
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="screenshots/home.png" width="220"/><br>
+      <b>Home</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/productDetails.png" width="220"/><br>
+      <b>Product Details</b>
+    </td>
+  </tr>
 
-<p align="center">
-  <img src="screenshots/home.png" width="250"/>
-</p>
+  <tr>
+    <td align="center">
+      <img src="screenshots/checkout.png" width="220"/><br>
+      <b>Checkout</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/addAddress.png" width="220"/><br>
+      <b>Add Address</b>
+    </td>
+  </tr>
 
-### Product Details
+  <tr>
+    <td align="center">
+      <img src="screenshots/addCard.png" width="220"/><br>
+      <b>Add Payment Card</b>
+    </td>
+    <td align="center">
+      <img src="screenshots/placeorder.png" width="220"/><br>
+      <b>Place Order</b>
+    </td>
+  </tr>
 
-<p align="center">
-  <img src="screenshots/details.png" width="250"/>
-</p>
-
-### Checkout
-
-<p align="center">
-  <img src="screenshots/checkout.png" width="250"/>
-</p>
-
-### Payment
-
-<p align="center">
-  <img src="screenshots/payment.png" width="250"/>
-</p>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="screenshots/checkoutDone.png" width="220"/><br>
+      <b>Order Success</b>
+    </td>
+  </tr>
+</table>
 
 ---
 
