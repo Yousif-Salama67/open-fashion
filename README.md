@@ -145,7 +145,6 @@ flutter run
 - flutter_svg
 - google_fonts
 - gap
-- flutter_credit_card
 
 ---
 
